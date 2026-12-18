@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": "PM-KISAN",
+    "name": "PM-KISAN",
+    "state": "India",
+    "category": "Agriculture",
+    "details": "PM-KISAN is an Indian government income support scheme for eligible landholding farmer families. The scheme provides financial assistance of Rs. 6000 per year in three instalments, subject to scheme rules and exclusions.",
+    "eligibility": "Eligible landholding farmer families, subject to exclusions and current government rules.",
+    "officialUrl": "https://pmkisan.gov.in/"
+  },
+  {
+    "id": "PM-JAY",
+    "name": "Ayushman Bharat PM-JAY",
+    "state": "India",
+    "category": "Healthcare",
+    "details": "PM-JAY provides eligible beneficiary families with health cover for specified secondary and tertiary hospital care at empanelled hospitals. Eligibility is based on government beneficiary records and applicable rules.",
+    "eligibility": "People identified as eligible beneficiaries under the scheme's applicable criteria.",
+    "officialUrl": "https://pmjay.gov.in/"
+  },
+  {
+    "id": "PM-UJJWALA",
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "state": "India",
+    "category": "Women and Household",
+    "details": "PMUY supports eligible adult women from poor households to obtain LPG connections, subject to current eligibility rules and documentation.",
+    "eligibility": "Eligible adult women from households meeting the scheme criteria.",
+    "officialUrl": "https://www.pmuy.gov.in/"
+  },
+  {
+    "id": "PUDHUMAI-PENN",
+    "name": "Pudhumai Penn",
+    "state": "Tamil Nadu",
+    "category": "Education",
+    "details": "The Moovalur Ramamirtham Ammaiyar Higher Education Assurance Scheme, commonly called Pudhumai Penn, provides eligible girl students with monthly financial assistance for pursuing higher education, subject to current state rules.",
+    "eligibility": "Eligible girl students meeting the prescribed schooling and higher education conditions.",
+    "officialUrl": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "TAMIL-PUDHALVAN",
+    "name": "Tamil Pudhalvan",
+    "state": "Tamil Nadu",
+    "category": "Education",
+    "details": "Tamil Pudhalvan is a Tamil Nadu higher education support scheme for eligible male students, subject to the scheme's current schooling and higher education conditions.",
+    "eligibility": "Eligible male students meeting the prescribed schooling and higher education conditions.",
+    "officialUrl": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "MAGALIR-URIMAI",
+    "name": "Kalaignar Magalir Urimai Thogai",
+    "state": "Tamil Nadu",
+    "category": "Women Welfare",
+    "details": "This Tamil Nadu scheme provides monthly financial assistance to eligible women heads of households, subject to government eligibility criteria and exclusions.",
+    "eligibility": "Eligible women heads of households meeting the current state criteria.",
+    "officialUrl": "https://www.tn.gov.in/"
+  },
+  {
+    "id": "PM-VISHWAKARMA",
+    "name": "PM Vishwakarma",
+    "state": "India",
+    "category": "Skill Development",
+    "details": "PM Vishwakarma supports eligible traditional artisans and craftspeople through recognition, skill training, toolkit support and other benefits under scheme rules.",
+    "eligibility": "Traditional artisans and craftspeople in notified trades who meet the scheme conditions.",
+    "officialUrl": "https://pmvishwakarma.gov.in/"
+  },
+  {
+    "id": "PMAY",
+    "name": "Pradhan Mantri Awas Yojana",
+    "state": "India",
+    "category": "Housing",
+    "details": "PMAY supports eligible households for housing assistance through its applicable rural or urban components, subject to current scheme guidelines.",
+    "eligibility": "Households meeting the eligibility rules of the applicable PMAY component.",
+    "officialUrl": "https://pmaymis.gov.in/"
+  }
+]
